@@ -37,3 +37,12 @@ Lastly, the two parameters left.
 `texture` : the texture that the element will recieve. If you do not have a texture or wish to provide none, set `texture` to `GUIElement.NullTexture`.  
 `texturePortion` : defines the portion of the texture you want to be put onto the element. This is only used if you are using an atlas texture for your element. If you are not using an atlas texture, set `texturePortion` to `GUIElement.Null`.  
 
+That is it for all of the parameters. Now it is to explaining the methods.  
+
+## GUI functions  
+
+```cs 
+public void SetRelativePosition(Vector2 relativePositionInPercentage)
+```  
+
+This will change the relative position of the element in the pre-defined relative position you provided when creating a new element.  
