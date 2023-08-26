@@ -1,4 +1,4 @@
-## GUI information
+## GUI Basics
 
 GUI is pretty simple for this game.
 
